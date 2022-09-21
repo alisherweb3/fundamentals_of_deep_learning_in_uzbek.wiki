@@ -1,6 +1,14 @@
 Welcome to the fundamentals_of_deep_learning wiki!
 
-# nyroset
+Python tilini deep learning asoslari haqidagi kitob tarjimasiga xush kelibsiz!
+
+
+# 1. NeyroAloqalar
+
+## Aqqli mashinalar yaratish
+## A'nanaviy komyuter dasturlarini chegaralari
+## Neyron
+## 
 
 # 2. obucheniya neyrosetey s prayaminmi rasprosrostreenium signala
 
