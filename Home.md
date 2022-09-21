@@ -1,7 +1,10 @@
-Welcome to the fundamentals_of_deep_learning wiki!
+
 
 Python tilini deep learning asoslari haqidagi kitob tarjimasiga xush kelibsiz!
 
+Bu wiki da siz Su'niy intellektning keyingi avlodi uchun yangi algoritmlar yaratishni o'rganasiz! 
+
+Bundan tahsqari b kitob sizning bu dastulash olamiga qo'ygan birinchi qadamingiz bo'lib, 
 
 # 1. NeyroAloqalar
 
@@ -10,9 +13,35 @@ Python tilini deep learning asoslari haqidagi kitob tarjimasiga xush kelibsiz!
 ## Neyron
 ## 
 
-# 2. obucheniya neyrosetey s prayaminmi rasprosrostreenium signala
+# 2. NeyroAloqalarni to'g'ridan to'g'ri signal tarqatishni o'rgatish
 
-# 3. neyroseti with tensorFlow
+## Fastfood muammosi
+## Gradientniy spusk
+
+## Delta qoidalar va O'rganish tempi
+
+## Gradientniy spusk va Sigmidniy neyronlar 
+
+## Algoritm obratnogo rasprastraneniya oshibok
+
+## stoxastichniy va mini  paketniy gradientniy spusk
+
+## Pereobucheniya va Nabor dannix dlya testirovaniya va proverki
+
+## Borba s pereobucheniyem v glubokix neyrosetyax
+
+## Rezyume
+
+
+# 3. Tenserflow da neyroaloqalar
+
+## Tenserflow nima?
+## sravneniya v atensorflow orqali alternativlariin yaratish
+
+
+## Tensorflowni o'rnatish
+
+## Tenserflow da peremmeniylarni yaratish va 
 
 #. 4. Ne tolka s gradientniy spusk
 
